@@ -272,6 +272,19 @@ Parameters: `<sea level>` - the sea level as a float32 value.
 ### StreetTool
 ### SubwayTool
 ### TextDecal
+
+Creates a text decal at the specified position.
+
+Parameters:
+
+`<text>` `<x position>` `<z position>` `[height multiplier]` `[color]`
+
+`<text>` - the text. Values containing spaces must be encased in quotes.   
+`<x position>` - the x position as a float32 value.    
+`<z position>` - the z position as a float32 value.     
+`[height multiplier]` - a text height multiplier in the range of 1.0-8.0.   
+`[color]` - the text color in float32 RGBA. Each value is in the range of 0.0-1.0.   
+
 ### ToggleGodPanel
 ### ToggleGridVisibility
 ### ToggleMayorPanel
